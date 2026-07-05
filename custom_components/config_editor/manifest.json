@@ -1,0 +1,13 @@
+{
+  "domain": "config_editor",
+  "name": "Config Editor Panel",
+  "codeowners": ["@HomeVaultFr"],
+  "config_flow": true,
+  "dependencies": ["http", "panel_custom"],
+  "documentation": "https://github.com/HomeVaultFr/config-editor-panel",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/HomeVaultFr/config-editor-panel/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

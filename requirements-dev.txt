@@ -1,0 +1,4 @@
+coverage==7.14.3
+PyYAML==6.0.3
+pip-audit==2.10.1
+ruff==0.15.20

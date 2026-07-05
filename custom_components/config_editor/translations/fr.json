@@ -1,0 +1,103 @@
+{
+  "config": {
+    "abort": {
+      "single_instance_allowed": "Config Editor Panel est deja configure."
+    },
+    "step": {
+      "user": {
+        "title": "Config Editor Panel",
+        "description": "Configurer le panneau d'administration pour editer /config.",
+        "data": {
+          "read_only_mode": "Mode lecture seule",
+          "allow_secrets": "Autoriser l'edition de secrets.yaml",
+          "allow_all_files": "Autoriser tous les fichiers UTF-8 sous /config",
+          "allow_restart": "Autoriser l'action de redemarrage",
+          "allow_yaml_reload": "Autoriser le rechargement YAML",
+          "backup_keep_per_file": "Nombre de sauvegardes a conserver par fichier",
+          "editable_paths": "Chemins editables en plus",
+          "ignored_directories": "Dossiers ignores en plus",
+          "allowed_extensions": "Extensions autorisees en plus",
+          "backup_secrets": "Sauvegarder secrets.yaml"
+        },
+        "data_description": {
+          "read_only_mode": "Autorise les administrateurs a parcourir et previsualiser les fichiers sans sauvegarder, supprimer, restaurer, recharger YAML ou redemarrer Home Assistant.",
+          "allow_secrets": "Autorise les administrateurs a ouvrir et modifier secrets.yaml depuis le panneau.",
+          "allow_all_files": "Autorise les administrateurs a lister et modifier les fichiers UTF-8 reguliers sous /config, sauf les dossiers internes proteges.",
+          "allow_restart": "Affiche et active l'action de redemarrage de Home Assistant dans le panneau.",
+          "allow_yaml_reload": "Affiche et active l'action de rechargement YAML dans le panneau.",
+          "backup_keep_per_file": "Definit combien de sauvegardes internes sont conservees pour chaque fichier modifie.",
+          "editable_paths": "Liste de fichiers ou dossiers relatifs, separes par des virgules ou retours ligne, a autoriser en plus de la liste par defaut.",
+          "ignored_directories": "Liste de dossiers relatifs, separes par des virgules ou retours ligne, a masquer et bloquer en plus de la liste interne.",
+          "allowed_extensions": "Liste d'extensions de fichier, separees par des virgules ou retours ligne, a autoriser sans activer l'acces large.",
+          "backup_secrets": "Autorise les sauvegardes internes de secrets.yaml. Desactive par defaut pour eviter des copies de secrets."
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigurer Config Editor Panel",
+        "description": "Mettre a jour les options du panneau d'administration pour /config.",
+        "data": {
+          "read_only_mode": "Mode lecture seule",
+          "allow_secrets": "Autoriser l'edition de secrets.yaml",
+          "allow_all_files": "Autoriser tous les fichiers UTF-8 sous /config",
+          "allow_restart": "Autoriser l'action de redemarrage",
+          "allow_yaml_reload": "Autoriser le rechargement YAML",
+          "backup_keep_per_file": "Nombre de sauvegardes a conserver par fichier",
+          "editable_paths": "Chemins editables en plus",
+          "ignored_directories": "Dossiers ignores en plus",
+          "allowed_extensions": "Extensions autorisees en plus",
+          "backup_secrets": "Sauvegarder secrets.yaml"
+        },
+        "data_description": {
+          "read_only_mode": "Autorise les administrateurs a parcourir et previsualiser les fichiers sans sauvegarder, supprimer, restaurer, recharger YAML ou redemarrer Home Assistant.",
+          "allow_secrets": "Autorise les administrateurs a ouvrir et modifier secrets.yaml depuis le panneau.",
+          "allow_all_files": "Autorise les administrateurs a lister et modifier les fichiers UTF-8 reguliers sous /config, sauf les dossiers internes proteges.",
+          "allow_restart": "Affiche et active l'action de redemarrage de Home Assistant dans le panneau.",
+          "allow_yaml_reload": "Affiche et active l'action de rechargement YAML dans le panneau.",
+          "backup_keep_per_file": "Definit combien de sauvegardes internes sont conservees pour chaque fichier modifie.",
+          "editable_paths": "Liste de fichiers ou dossiers relatifs, separes par des virgules ou retours ligne, a autoriser en plus de la liste par defaut.",
+          "ignored_directories": "Liste de dossiers relatifs, separes par des virgules ou retours ligne, a masquer et bloquer en plus de la liste interne.",
+          "allowed_extensions": "Liste d'extensions de fichier, separees par des virgules ou retours ligne, a autoriser sans activer l'acces large.",
+          "backup_secrets": "Autorise les sauvegardes internes de secrets.yaml. Desactive par defaut pour eviter des copies de secrets."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options de Config Editor Panel",
+        "description": "La configuration YAML peut initialiser cette entree; les options enregistrees ici s'appliquent en direct apres le chargement de l'entree.",
+        "data": {
+          "read_only_mode": "Mode lecture seule",
+          "allow_secrets": "Autoriser l'edition de secrets.yaml",
+          "allow_all_files": "Autoriser tous les fichiers UTF-8 sous /config",
+          "allow_restart": "Autoriser l'action de redemarrage",
+          "allow_yaml_reload": "Autoriser le rechargement YAML",
+          "backup_keep_per_file": "Nombre de sauvegardes a conserver par fichier",
+          "editable_paths": "Chemins editables en plus",
+          "ignored_directories": "Dossiers ignores en plus",
+          "allowed_extensions": "Extensions autorisees en plus",
+          "backup_secrets": "Sauvegarder secrets.yaml"
+        },
+        "data_description": {
+          "read_only_mode": "Autorise les administrateurs a parcourir et previsualiser les fichiers sans sauvegarder, supprimer, restaurer, recharger YAML ou redemarrer Home Assistant.",
+          "allow_secrets": "Autorise les administrateurs a ouvrir et modifier secrets.yaml depuis le panneau.",
+          "allow_all_files": "Autorise les administrateurs a lister et modifier les fichiers UTF-8 reguliers sous /config, sauf les dossiers internes proteges.",
+          "allow_restart": "Affiche et active l'action de redemarrage de Home Assistant dans le panneau.",
+          "allow_yaml_reload": "Affiche et active l'action de rechargement YAML dans le panneau.",
+          "backup_keep_per_file": "Definit combien de sauvegardes internes sont conservees pour chaque fichier modifie.",
+          "editable_paths": "Liste de fichiers ou dossiers relatifs, separes par des virgules ou retours ligne, a autoriser en plus de la liste par defaut.",
+          "ignored_directories": "Liste de dossiers relatifs, separes par des virgules ou retours ligne, a masquer et bloquer en plus de la liste interne.",
+          "allowed_extensions": "Liste d'extensions de fichier, separees par des virgules ou retours ligne, a autoriser sans activer l'acces large.",
+          "backup_secrets": "Autorise les sauvegardes internes de secrets.yaml. Desactive par defaut pour eviter des copies de secrets."
+        }
+      }
+    }
+  },
+  "issues": {
+    "allow_all_files_enabled": {
+      "title": "Config Editor Panel peut modifier tous les fichiers",
+      "description": "L'option allow_all_files est activee. Les administrateurs peuvent modifier les fichiers UTF-8 reguliers sous /config hors de la liste YAML par defaut. Desactivez allow_all_files si cet acces large n'est pas requis."
+    }
+  }
+}

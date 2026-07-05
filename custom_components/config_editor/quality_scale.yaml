@@ -1,0 +1,192 @@
+rules:
+  # Bronze
+  action-setup:
+    status: exempt
+    comment: |
+      This integration does not register Home Assistant service actions.
+
+  appropriate-polling:
+    status: exempt
+    comment: |
+      This integration does not poll a device or external service.
+
+  brands: done
+  common-modules: done
+  config-flow-test-coverage: done
+  config-flow: done
+  dependency-transparency: done
+
+  docs-actions:
+    status: exempt
+    comment: |
+      This integration does not provide Home Assistant service actions.
+
+  docs-triggers:
+    status: exempt
+    comment: |
+      This integration does not provide triggers.
+
+  docs-conditions:
+    status: exempt
+    comment: |
+      This integration does not provide conditions.
+
+  docs-high-level-description: done
+  docs-installation-instructions: done
+  docs-removal-instructions: done
+
+  entity-event-setup:
+    status: exempt
+    comment: |
+      This integration does not create entities.
+
+  entity-unique-id:
+    status: exempt
+    comment: |
+      This integration does not create entities.
+
+  has-entity-name:
+    status: exempt
+    comment: |
+      This integration does not create entities.
+
+  runtime-data: done
+
+  test-before-configure:
+    status: exempt
+    comment: |
+      There is no external device, service, or credential to validate in the
+      config flow.
+
+  test-before-setup:
+    status: exempt
+    comment: |
+      There is no external device, service, or credential to validate before
+      setup.
+
+  unique-config-entry: done
+
+  # Silver
+  action-exceptions:
+    status: exempt
+    comment: |
+      This integration does not register Home Assistant service actions.
+
+  config-entry-unloading: done
+
+  docs-configuration-parameters: done
+  docs-installation-parameters: done
+
+  entity-unavailable:
+    status: exempt
+    comment: |
+      This integration does not create entities.
+
+  integration-owner: done
+
+  log-when-unavailable:
+    status: exempt
+    comment: |
+      This integration does not connect to an external device or service.
+
+  parallel-updates:
+    status: exempt
+    comment: |
+      This integration does not create polling entities.
+
+  reauthentication-flow:
+    status: exempt
+    comment: |
+      This integration does not authenticate to an external service.
+
+  test-coverage: done
+
+  # Gold
+  devices:
+    status: exempt
+    comment: |
+      This integration does not create devices.
+
+  diagnostics: done
+
+  discovery-update-info:
+    status: exempt
+    comment: |
+      This integration has no discovery source.
+
+  discovery:
+    status: exempt
+    comment: |
+      This integration does not discover devices.
+
+  docs-supported-devices:
+    status: exempt
+    comment: |
+      This integration does not support or create devices.
+
+  docs-data-update: done
+  docs-examples: done
+  docs-known-limitations: done
+  docs-supported-functions: done
+  docs-troubleshooting: done
+  docs-use-cases: done
+
+  dynamic-devices:
+    status: exempt
+    comment: |
+      This integration does not create devices.
+
+  entity-category:
+    status: exempt
+    comment: |
+      This integration does not create entities.
+
+  entity-device-class:
+    status: exempt
+    comment: |
+      This integration does not create entities.
+
+  entity-disabled-by-default:
+    status: exempt
+    comment: |
+      This integration does not create entities.
+
+  entity-translations:
+    status: exempt
+    comment: |
+      This integration does not create entities.
+
+  exception-translations:
+    status: exempt
+    comment: |
+      This integration does not register service actions or raise
+      HomeAssistantError exceptions from service calls. API errors are
+      structured HTTP payloads consumed by the custom panel frontend, and repair
+      issue text is translated.
+
+  icon-translations:
+    status: exempt
+    comment: |
+      This integration does not create entities.
+
+  reconfiguration-flow: done
+  repair-issues: done
+
+  stale-devices:
+    status: exempt
+    comment: |
+      This integration does not create devices.
+
+  # Platinum
+  async-dependency:
+    status: exempt
+    comment: |
+      This integration declares no runtime Python dependency.
+
+  inject-websession:
+    status: exempt
+    comment: |
+      This integration has no runtime network client that accepts a Home
+      Assistant websession.
+
+  strict-typing: done

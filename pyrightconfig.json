@@ -1,0 +1,17 @@
+{
+  "include": ["custom_components/config_editor"],
+  "exclude": [".venv", "custom_components/config_editor/www", "graphify-out", "node_modules"],
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "strict",
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none",
+  "reportMissingTypeStubs": "none",
+  "reportUnknownArgumentType": "warning",
+  "reportUnknownMemberType": "warning",
+  "reportUnknownParameterType": "warning",
+  "reportUnknownVariableType": "warning",
+  "reportPrivateUsage": "none",
+  "reportUntypedBaseClass": "warning",
+  "reportUntypedFunctionDecorator": "warning",
+  "reportUnusedFunction": "none"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "config-editor-panel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:hacs-local": "python scripts/check_hacs_readiness.py",
+    "check:hacs-remote": "python scripts/check_hacs_readiness.py --remote",
+    "check:js": "for file in custom_components/config_editor/www/config-editor-panel.js custom_components/config_editor/www/src/*.js; do node --check \"$file\"; done",
+    "lint:js": "eslint custom_components/config_editor/www tests/*.mjs playwright.config.mjs",
+    "format": "prettier --write \"**/*.{js,mjs,json,md,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{js,mjs,json,md,yml,yaml}\"",
+    "test:js": "node tests/js_modules.mjs && node tests/js_panel_regressions.mjs",
+    "coverage:js": "c8 node tests/js_modules.mjs && c8 node tests/js_panel_regressions.mjs",
+    "test:e2e": "playwright test",
+    "typecheck": "pyright"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.61.1",
+    "c8": "11.0.0",
+    "eslint": "10.6.0",
+    "globals": "17.7.0",
+    "prettier": "3.9.1",
+    "pyright": "1.1.411"
+  }
+}

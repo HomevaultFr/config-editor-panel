@@ -1,0 +1,103 @@
+{
+  "config": {
+    "abort": {
+      "single_instance_allowed": "Config Editor Panel is already configured."
+    },
+    "step": {
+      "user": {
+        "title": "Config Editor Panel",
+        "description": "Configure the admin-only /config editor panel.",
+        "data": {
+          "read_only_mode": "Read-only mode",
+          "allow_secrets": "Allow editing secrets.yaml",
+          "allow_all_files": "Allow all UTF-8 files under /config",
+          "allow_restart": "Allow restart action",
+          "allow_yaml_reload": "Allow YAML reload action",
+          "backup_keep_per_file": "Backups to keep per file",
+          "editable_paths": "Extra editable paths",
+          "ignored_directories": "Extra ignored directories",
+          "allowed_extensions": "Extra allowed extensions",
+          "backup_secrets": "Back up secrets.yaml"
+        },
+        "data_description": {
+          "read_only_mode": "Allows administrators to browse and preview files without saving, deleting, restoring, reloading YAML, or restarting Home Assistant.",
+          "allow_secrets": "Allows administrators to open and edit secrets.yaml from the panel.",
+          "allow_all_files": "Allows administrators to list and edit regular UTF-8 files below /config, except protected internal directories.",
+          "allow_restart": "Shows and enables the Home Assistant restart action in the panel.",
+          "allow_yaml_reload": "Shows and enables the YAML reload action in the panel.",
+          "backup_keep_per_file": "Controls how many internal backups are retained for each edited file.",
+          "editable_paths": "Comma- or newline-separated relative files or directories to allow in addition to the default allowlist.",
+          "ignored_directories": "Comma- or newline-separated relative directories to hide and block in addition to the built-in denylist.",
+          "allowed_extensions": "Comma- or newline-separated file extensions to allow without enabling broad file access.",
+          "backup_secrets": "Allows internal backups to be created for secrets.yaml. Disabled by default to avoid storing extra secret copies."
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Config Editor Panel",
+        "description": "Update the admin-only /config editor panel options.",
+        "data": {
+          "read_only_mode": "Read-only mode",
+          "allow_secrets": "Allow editing secrets.yaml",
+          "allow_all_files": "Allow all UTF-8 files under /config",
+          "allow_restart": "Allow restart action",
+          "allow_yaml_reload": "Allow YAML reload action",
+          "backup_keep_per_file": "Backups to keep per file",
+          "editable_paths": "Extra editable paths",
+          "ignored_directories": "Extra ignored directories",
+          "allowed_extensions": "Extra allowed extensions",
+          "backup_secrets": "Back up secrets.yaml"
+        },
+        "data_description": {
+          "read_only_mode": "Allows administrators to browse and preview files without saving, deleting, restoring, reloading YAML, or restarting Home Assistant.",
+          "allow_secrets": "Allows administrators to open and edit secrets.yaml from the panel.",
+          "allow_all_files": "Allows administrators to list and edit regular UTF-8 files below /config, except protected internal directories.",
+          "allow_restart": "Shows and enables the Home Assistant restart action in the panel.",
+          "allow_yaml_reload": "Shows and enables the YAML reload action in the panel.",
+          "backup_keep_per_file": "Controls how many internal backups are retained for each edited file.",
+          "editable_paths": "Comma- or newline-separated relative files or directories to allow in addition to the default allowlist.",
+          "ignored_directories": "Comma- or newline-separated relative directories to hide and block in addition to the built-in denylist.",
+          "allowed_extensions": "Comma- or newline-separated file extensions to allow without enabling broad file access.",
+          "backup_secrets": "Allows internal backups to be created for secrets.yaml. Disabled by default to avoid storing extra secret copies."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Config Editor Panel options",
+        "description": "YAML configuration can bootstrap this entry; options saved here apply live after the entry is loaded.",
+        "data": {
+          "read_only_mode": "Read-only mode",
+          "allow_secrets": "Allow editing secrets.yaml",
+          "allow_all_files": "Allow all UTF-8 files under /config",
+          "allow_restart": "Allow restart action",
+          "allow_yaml_reload": "Allow YAML reload action",
+          "backup_keep_per_file": "Backups to keep per file",
+          "editable_paths": "Extra editable paths",
+          "ignored_directories": "Extra ignored directories",
+          "allowed_extensions": "Extra allowed extensions",
+          "backup_secrets": "Back up secrets.yaml"
+        },
+        "data_description": {
+          "read_only_mode": "Allows administrators to browse and preview files without saving, deleting, restoring, reloading YAML, or restarting Home Assistant.",
+          "allow_secrets": "Allows administrators to open and edit secrets.yaml from the panel.",
+          "allow_all_files": "Allows administrators to list and edit regular UTF-8 files below /config, except protected internal directories.",
+          "allow_restart": "Shows and enables the Home Assistant restart action in the panel.",
+          "allow_yaml_reload": "Shows and enables the YAML reload action in the panel.",
+          "backup_keep_per_file": "Controls how many internal backups are retained for each edited file.",
+          "editable_paths": "Comma- or newline-separated relative files or directories to allow in addition to the default allowlist.",
+          "ignored_directories": "Comma- or newline-separated relative directories to hide and block in addition to the built-in denylist.",
+          "allowed_extensions": "Comma- or newline-separated file extensions to allow without enabling broad file access.",
+          "backup_secrets": "Allows internal backups to be created for secrets.yaml. Disabled by default to avoid storing extra secret copies."
+        }
+      }
+    }
+  },
+  "issues": {
+    "allow_all_files_enabled": {
+      "title": "Config Editor Panel can edit all files",
+      "description": "The allow_all_files option is enabled. Administrators can edit regular UTF-8 files under /config outside the default YAML allowlist. Disable allow_all_files if this broad access is not required."
+    }
+  }
+}
